@@ -9,7 +9,7 @@ int main(int argc, char *argv[]) {
     int a = atoi(argv[1]);
     int b = atoi(argv[2]);
     
-    // v1.0: Multiplicación
-    printf("Resultado: %d\n", a * b);
+    // v1.0: Resta
+    printf("Resultado: %d\n", a - b);
     return 0;
 } 
